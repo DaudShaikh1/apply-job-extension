@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Assistant</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f5f7fb;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    input {
+      width: 70%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 10px;
+      margin-left: 10px;
+      border: none;
+      background: #4CAF50;
+      color: white;
+      border-radius: 6px;
+    }
+
+    .job {
+      background: white;
+      padding: 15px;
+      margin-top: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2>💼 Job Assistant Dashboard</h2>
+
+    <input id="keywords" placeholder="Java Spring Boot"/>
+    <input id="location" placeholder="Dubai / Remote"/>
+    <button id="search">Search</button>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Job Apply Assistant",
+  "version": "1.0",
+  "permissions": ["tabs", "storage"],
+  "action": {
+    "default_title": "Open Job Assistant"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
